@@ -18,6 +18,23 @@ for (const [key, file] of Object.entries({ phone: 'layout-phone-390.json', table
   layouts[key] = JSON.parse(fs.readFileSync(path.join(root, 'reference/layout', file), 'utf8'));
 }
 
+function positionScroll(layout, targetY) {
+  function visit(node, parentY = 0) {
+    const box = node.b || [0, 0, 0, 0];
+    const y = parentY + box[1];
+    if (node.n === 'Save the Date Scroll') {
+      node.b[1] += targetY - y;
+      return true;
+    }
+    return (node.k || []).some(child => visit(child, y));
+  }
+  visit(layout.root);
+}
+
+positionScroll(layouts.phone, 438);
+positionScroll(layouts.tablet, 438);
+positionScroll(layouts.desktop, 640);
+
 function esc(s) { return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function cssB(b) { return `left:${b[0]}px;top:${b[1]}px;width:${b[2]}px;height:${b[3]}px;`; }
 function textStyle(ty) { return `font-family:${ty.ff},serif;font-size:${ty.fs}px;font-weight:${ty.fw};line-height:${ty.lh === 'normal' ? 'normal' : ty.lh + 'px'};letter-spacing:${ty.ls || 0}px;color:${ty.c};text-align:${ty.ta === 'start' ? 'left' : ty.ta};`; }
