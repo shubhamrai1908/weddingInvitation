@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:wedding-of-bhawani-and-urvashi@wedding-invitation
-DTSTAMP:20261225T104700Z
-DTSTART:20270122T143000Z
-DTEND:20270122T183000Z
+DTSTAMP:20261225T111600Z
+DTSTART:20270129T053000Z
+DTEND:20270129T073000Z
 SUMMARY:Wedding of Bhawani and Urvashi
-LOCATION:Venue Name\, Full street address\, Dehradun\, Uttarakhand
-DESCRIPTION:With the blessings of Baba Kedar and our elders\, we invite you to the wedding of our beloved son
+LOCATION:Venue Name\, Triyuginarayan Temple\, Uttarakhand
+DESCRIPTION:With the blessings of Mahadev & Maa Parvati and our elders\, we invite you to the wedding of our beloved son
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

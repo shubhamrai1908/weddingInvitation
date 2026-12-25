@@ -168,7 +168,7 @@ function initSnow(){if(document.querySelector('.snow-canvas'))return;const c=doc
 function initBells(){document.querySelectorAll('[data-comp="bell"]').forEach(el=>{el.style.transformOrigin='50% 0';el.addEventListener('pointermove',()=>{el.style.rotate='2deg'});el.addEventListener('pointerleave',()=>el.style.rotate='0deg');el.addEventListener('click',()=>{el.style.rotate='18deg';setTimeout(()=>el.style.rotate='0deg',180);const c=new Audio('audio/bell-chime.mp3');c.volume=.6;c.play().catch(()=>{})})})}
 function initAmbience(){let unlocked=false;const audio=new Audio('audio/wind.mp3');audio.loop=true;audio.volume=.07;const unlock=()=>{if(unlocked)return;unlocked=true;audio.play().then(()=>audio.pause()).then(()=>audio.play().catch(()=>{})).catch(()=>{});removeEventListener('pointerdown',unlock);removeEventListener('keydown',unlock)};addEventListener('pointerdown',unlock,{once:true});addEventListener('keydown',unlock,{once:true})}
 function initScrollStage(){const len=document.createElement('script');len.src='https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js';len.onload=()=>{if(window.Lenis)new Lenis({duration:innerWidth<768?6:innerWidth<1280?3:1})};document.head.appendChild(len)}
-mount();initComponents();addEventListener('resize',()=>{mount();initComponents();requestAnimationFrame(centerHeroNames)});document.fonts?.ready?.then(()=>{mount();requestAnimationFrame(centerHeroNames)});setTimeout(centerHeroNames,800);
+mount();initComponents();addEventListener('resize',()=>{mount();initComponents();requestAnimationFrame(centerHeroNames)});document.fonts?.ready?.then(()=>{mount();initComponents();requestAnimationFrame(centerHeroNames)});setTimeout(centerHeroNames,800);
 `;
 
 function makeIndex(embedded) {
