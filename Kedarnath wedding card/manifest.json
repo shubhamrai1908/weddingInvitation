@@ -1,0 +1,552 @@
+{
+ "name": "Kedarnath wedding card",
+ "version": 2,
+ "note": "Artwork generated with Nano Banana Pro, keyed, composed and optimised for the web (use the files exactly as published: never resize, recompress or upscale them). Download every entry: 'url' is the address, 'file' the path to save it under. No customer photos are included.",
+ "images": [
+  {
+   "file": "images/sky.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948656/kedarnath/sky.webp",
+   "width": 1920,
+   "height": 1565,
+   "alpha": false,
+   "role": "Hero sky gradient, pale at the top so the names stay readable",
+   "usedBy": "all layouts"
+  },
+  {
+   "file": "images/sun.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948656/kedarnath/sun.webp",
+   "width": 726,
+   "height": 616,
+   "alpha": true,
+   "role": "Pale winter sun glow behind the temple",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/cloud.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948636/kedarnath/cloud.webp",
+   "width": 1600,
+   "height": 1290,
+   "alpha": true,
+   "role": "Mist band that drifts sideways (kd-drift) and runs past both edges",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/mountain.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948650/kedarnath/mountain.webp",
+   "width": 1600,
+   "height": 1585,
+   "alpha": true,
+   "role": "Himalayan peaks with pine slopes, transparent sky",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/temple-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948658/kedarnath/temple-d.webp",
+   "width": 1515,
+   "height": 3526,
+   "alpha": true,
+   "role": "Temple, stairs, lamps, couple walking up, snow slopes and pines (desktop plate 1515x3526)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/temple-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948657/kedarnath/temple-c.webp",
+   "width": 876,
+   "height": 3156,
+   "alpha": true,
+   "role": "Same plate for phone and tablet (876x3156)",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/trishul-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948660/kedarnath/trishul-d.webp",
+   "width": 456,
+   "height": 2385,
+   "alpha": true,
+   "role": "Gold trishul flag pole (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/trishul-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948660/kedarnath/trishul-c.webp",
+   "width": 116,
+   "height": 607,
+   "alpha": true,
+   "role": "Gold trishul flag pole (compact)",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/eave-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948638/kedarnath/eave-d.webp",
+   "width": 1515,
+   "height": 478,
+   "alpha": true,
+   "role": "Carved wood eaves with snow, icicles and marigold garlands, both corners (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/eave-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948637/kedarnath/eave-c.webp",
+   "width": 886,
+   "height": 464,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/bell-1.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948633/kedarnath/bell-1.webp",
+   "width": 160,
+   "height": 645,
+   "alpha": true,
+   "role": "Brass bell on a marigold garland cord (first two bells)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/bell-2.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948634/kedarnath/bell-2.webp",
+   "width": 160,
+   "height": 645,
+   "alpha": true,
+   "role": "Brass bell on a plain cord (other bells)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/arch-390.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948631/kedarnath/arch-390.webp",
+   "width": 824,
+   "height": 1084,
+   "alpha": true,
+   "role": "Names arch, natural size for the phone layout; nine-slice (see the ba field of the layer 'Names Arch')",
+   "usedBy": "phone"
+  },
+  {
+   "file": "images/arch-834.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948632/kedarnath/arch-834.webp",
+   "width": 1377,
+   "height": 1822,
+   "alpha": true,
+   "role": "Names arch for the tablet layout",
+   "usedBy": "tablet"
+  },
+  {
+   "file": "images/arch-1440.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948631/kedarnath/arch-1440.webp",
+   "width": 1857,
+   "height": 2464,
+   "alpha": true,
+   "role": "Names arch for the desktop layout",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/terrace-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948659/kedarnath/terrace-d.webp",
+   "width": 1515,
+   "height": 3552,
+   "alpha": true,
+   "role": "Snowy stone terrace with gazebos and a bridge, then a plain snow plaza (desktop plate 1515x3552)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/terrace-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948658/kedarnath/terrace-c.webp",
+   "width": 868,
+   "height": 4326,
+   "alpha": true,
+   "role": "Same, compact (868x4326)",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/nandi.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948653/kedarnath/nandi.webp",
+   "width": 900,
+   "height": 917,
+   "alpha": true,
+   "role": "Stone Nandi with marigold garland on a carved plinth",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/lamptower.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948647/kedarnath/lamptower.webp",
+   "width": 368,
+   "height": 900,
+   "alpha": true,
+   "role": "Stone lamp tower (deepmala)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/hedge.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948644/kedarnath/hedge.webp",
+   "width": 900,
+   "height": 1102,
+   "alpha": true,
+   "role": "Snow-covered juniper and birch clump (left corner)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/hedge-r.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948643/kedarnath/hedge-r.webp",
+   "width": 900,
+   "height": 1102,
+   "alpha": true,
+   "role": "Mirror of hedge.webp (right corner)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/pillar-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948655/kedarnath/pillar-d.webp",
+   "width": 1515,
+   "height": 1058,
+   "alpha": true,
+   "role": "Snowy valley with a small temple, fades in from the top (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/pillar-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948654/kedarnath/pillar-c.webp",
+   "width": 869,
+   "height": 948,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/meet-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948650/kedarnath/meet-d.webp",
+   "width": 1515,
+   "height": 5675,
+   "alpha": true,
+   "role": "Frosted snow plate behind the message section (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/meet-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948649/kedarnath/meet-c.webp",
+   "width": 866,
+   "height": 3244,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/msg-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948653/kedarnath/msg-d.webp",
+   "width": 1515,
+   "height": 1865,
+   "alpha": true,
+   "role": "Ice-and-gold frame for the message card (desktop, interior flat white)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/msg-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948652/kedarnath/msg-c.webp",
+   "width": 674,
+   "height": 830,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/loc-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948648/kedarnath/loc-d.webp",
+   "width": 1515,
+   "height": 9148,
+   "alpha": true,
+   "role": "Long frosted plate for map, things to know, RSVP and countdown, with a transparent rounded window at the top for the couple photo (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/loc-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948647/kedarnath/loc-c.webp",
+   "width": 864,
+   "height": 5217,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/cd-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948635/kedarnath/cd-d.webp",
+   "width": 1515,
+   "height": 1875,
+   "alpha": true,
+   "role": "Frozen Mandakini valley under the countdown (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/cd-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948634/kedarnath/cd-c.webp",
+   "width": 862,
+   "height": 1067,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/kamal-d.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948645/kedarnath/kamal-d.webp",
+   "width": 488,
+   "height": 192,
+   "alpha": true,
+   "role": "Brahma Kamal divider with gold rules (desktop)",
+   "usedBy": "desktop"
+  },
+  {
+   "file": "images/kamal-c.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948645/kedarnath/kamal-c.webp",
+   "width": 330,
+   "height": 130,
+   "alpha": true,
+   "role": "Same, compact",
+   "usedBy": "phone, tablet"
+  },
+  {
+   "file": "images/kamal-flower.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948646/kedarnath/kamal-flower.webp",
+   "width": 360,
+   "height": 379,
+   "alpha": true,
+   "role": "Brahma Kamal flower cut-out for the Grand Reception corners",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/event-mehendi.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948640/kedarnath/event-mehendi.webp",
+   "width": 640,
+   "height": 380,
+   "alpha": false,
+   "role": "Scene for the Mehendi card (use for the function with id mehendi)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/event-haldi.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948640/kedarnath/event-haldi.webp",
+   "width": 640,
+   "height": 380,
+   "alpha": false,
+   "role": "Scene for Haldi (marigold garland)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/event-sangeet.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948642/kedarnath/event-sangeet.webp",
+   "width": 640,
+   "height": 380,
+   "alpha": false,
+   "role": "Scene for Sangeet",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/event-baraat.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948639/kedarnath/event-baraat.webp",
+   "width": 640,
+   "height": 380,
+   "alpha": false,
+   "role": "Scene for Baraat (lamps on steps)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/event-vivah.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948643/kedarnath/event-vivah.webp",
+   "width": 640,
+   "height": 380,
+   "alpha": false,
+   "role": "Scene for Vivah (temple doorway glow)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/event-reception.webp",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948641/kedarnath/event-reception.webp",
+   "width": 640,
+   "height": 380,
+   "alpha": false,
+   "role": "Scene for Reception (peak at dawn)",
+   "usedBy": "all"
+  },
+  {
+   "file": "images/flag-blank.png",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948668/kedarnath-pack/images/flag-blank.png",
+   "width": 700,
+   "height": 413,
+   "alpha": false,
+   "role": "Saffron flag cloth with gold borders and a trishul, WITHOUT text: draw the customer's flag text on it (see reference/components-spec.md)",
+   "usedBy": "all"
+  }
+ ],
+ "svg": [
+  {
+   "file": "svg/emblem.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948669/kedarnath-pack/svg/emblem.svg",
+   "role": "Trishul with damaru and crescent (one connected piece), invitation emblem and closing card"
+  },
+  {
+   "file": "svg/mandala.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948673/kedarnath-pack/svg/mandala.svg",
+   "role": "Snowflake mandala beside the 'Meet the bride and groom' heading (desktop)"
+  },
+  {
+   "file": "svg/sunburst.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948681/kedarnath-pack/svg/sunburst.svg",
+   "role": "Gold sunburst divider (above and below the Things to know and RSVP blocks)"
+  },
+  {
+   "file": "svg/divider.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948683/kedarnath-pack/svg/divider.svg",
+   "role": "Thin gold divider with snowflakes (countdown)"
+  },
+  {
+   "file": "svg/icon-hashtag.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948684/kedarnath-pack/svg/icon-hashtag.svg",
+   "role": "Hexagon icon, Things to know"
+  },
+  {
+   "file": "svg/icon-weather.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948686/kedarnath-pack/svg/icon-weather.svg",
+   "role": "Hexagon icon, Things to know"
+  },
+  {
+   "file": "svg/icon-staff.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948689/kedarnath-pack/svg/icon-staff.svg",
+   "role": "Hexagon icon, Things to know"
+  },
+  {
+   "file": "svg/icon-parking.svg",
+   "url": "https://res.cloudinary.com/ffeobwrt/image/upload/v1795948691/kedarnath-pack/svg/icon-parking.svg",
+   "role": "Hexagon icon, Things to know"
+  }
+ ],
+ "audio": [
+  {
+   "file": "audio/wind.mp3",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213289/kedarnath-pack/audio/wind.mp3",
+   "role": "24 s seamless mountain wind loop, always on, very quiet: the file is already mixed 20 dB down because iPhones ignore the volume setting; play it at volume 0.07 and never boost or replace it"
+  },
+  {
+   "file": "audio/bell-chime.mp3",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948694/kedarnath-pack/audio/bell-chime.mp3",
+   "role": "Single temple-bell chime for the hanging bells"
+  },
+  {
+   "file": "audio/music-placeholder.mp3",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948695/kedarnath-pack/audio/music-placeholder.mp3",
+   "role": "Gentle placeholder song (replace with the customer's MP3)"
+  }
+ ],
+ "reference": [
+  {
+   "file": "reference/layout/layout-phone-390.json",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213300/kedarnath-pack/reference/layout/layout-phone-390.json",
+   "role": "Exact layer layout for 390-wide stage"
+  },
+  {
+   "file": "reference/layout/layout-tablet-834.json",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948696/kedarnath-pack/reference/layout/layout-tablet-834.json",
+   "role": "Exact layer layout for 834-wide stage"
+  },
+  {
+   "file": "reference/layout/layout-desktop-1440.json",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795960582/kedarnath-pack/reference/layout/layout-desktop-1440.json",
+   "role": "Exact layer layout for 1440-wide stage"
+  },
+  {
+   "file": "reference/layout/README.md",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948698/kedarnath-pack/reference/layout/README.md",
+   "role": "How the layout files are built"
+  },
+  {
+   "file": "reference/effects/snowEngine.ts",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948698/kedarnath-pack/reference/effects/snowEngine.ts",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/SnowField.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948699/kedarnath-pack/reference/effects/SnowField.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/Flurries.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948699/kedarnath-pack/reference/effects/Flurries.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/CursorSparkle.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948700/kedarnath-pack/reference/effects/CursorSparkle.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/Carousel3D.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213300/kedarnath-pack/reference/effects/Carousel3D.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/EventCarousel.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948701/kedarnath-pack/reference/effects/EventCarousel.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/StoryCarousel.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948702/kedarnath-pack/reference/effects/StoryCarousel.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/PullScroll.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213299/kedarnath-pack/reference/effects/PullScroll.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/ReceptionCard.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948703/kedarnath-pack/reference/effects/ReceptionCard.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/ClosingCard.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948704/kedarnath-pack/reference/effects/ClosingCard.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/Ambience.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213292/kedarnath-pack/reference/effects/Ambience.tsx",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/calendar.ts",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213298/kedarnath-pack/reference/effects/calendar.ts",
+   "role": "Working source of this effect (React/TypeScript): port to plain JavaScript, keep the numbers"
+  },
+  {
+   "file": "reference/effects/Scene.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948705/kedarnath-pack/reference/effects/Scene.tsx",
+   "role": "How layers, parallax, reveals, arch border-image and the unroll shift are drawn"
+  },
+  {
+   "file": "reference/effects/stage.tsx",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948706/kedarnath-pack/reference/effects/stage.tsx",
+   "role": "How layers, parallax, reveals, arch border-image and the unroll shift are drawn"
+  },
+  {
+   "file": "reference/effects/types.ts",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795948706/kedarnath-pack/reference/effects/types.ts",
+   "role": "How layers, parallax, reveals, arch border-image and the unroll shift are drawn"
+  },
+  {
+   "file": "reference/css/kedarnath.css",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795956234/kedarnath-pack/reference/css/kedarnath.css",
+   "role": "Styles of the effects (lamp flicker, mist drift, Nandi breath, carousels, scroll, reception, closing, music capsule)"
+  },
+  {
+   "file": "reference/css/kedarnath-ui.css",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1795955854/kedarnath-pack/reference/css/kedarnath-ui.css",
+   "role": "Styles of the effects (lamp flicker, mist drift, Nandi breath, carousels, scroll, reception, closing, music capsule)"
+  },
+  {
+   "file": "reference/components-spec.md",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213291/kedarnath-pack/reference/components-spec.md",
+   "role": "Exact description of the countdown, RSVP form, map block, hanging bells, waving flag and message fill, plus engine details (springs, page growth, breakpoints, text fit)"
+  },
+  {
+   "file": "reference/wedding.example.json",
+   "url": "https://res.cloudinary.com/ffeobwrt/raw/upload/v1796213290/kedarnath-pack/reference/wedding.example.json",
+   "role": "Sample details in the structure the prompt's Section 0 maps to"
+  }
+ ]
+}

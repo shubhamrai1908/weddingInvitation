@@ -1,0 +1,225 @@
+{
+  "language": "English",
+  "couple": {
+    "groom": {
+      "name": "Aarav",
+      "parents": "Shri. Vikram Singh Rawat & Smt. Sunita Rawat",
+      "relation": "son of"
+    },
+    "bride": {
+      "name": "Kavya",
+      "parents": "Shri. Mahesh Chandra Negi & Smt. Radha Negi",
+      "relation": "daughter of"
+    }
+  },
+  "invitationLine": "With the blessings of Baba Kedar and our elders, we invite you to the wedding of our beloved son",
+  "wedding": {
+    "dateLabel": "Friday, 22 January 2027",
+    "pheraTime": "8:00 PM",
+    "startISO": "2027-01-22T20:00:00+05:30",
+    "endISO": "2027-01-23T00:00:00+05:30",
+    "venueName": "Venue Name",
+    "address": "Full street address, Dehradun, Uttarakhand",
+    "coordinates": [
+      30.3165,
+      78.0322
+    ],
+    "mapsLink": ""
+  },
+  "functions": [
+    {
+      "id": "mehendi",
+      "title": "Mehendi",
+      "day": "Wednesday",
+      "dateLabel": "20th Jan 2027",
+      "time": "4 Pm Onwards",
+      "startISO": "2027-01-20T16:00:00+05:30",
+      "endISO": "2027-01-20T20:00:00+05:30",
+      "place": "Dehradun, Uttarakhand",
+      "dress": "Wear soft green",
+      "colorName": "Sage green",
+      "color": "#7FB89A",
+      "motif": "henna"
+    },
+    {
+      "id": "haldi",
+      "title": "Haldi",
+      "day": "Thursday",
+      "dateLabel": "21st Jan 2027",
+      "time": "10 Am Onwards",
+      "startISO": "2027-01-21T10:00:00+05:30",
+      "endISO": "2027-01-21T13:00:00+05:30",
+      "place": "Dehradun, Uttarakhand",
+      "dress": "Wear yellow",
+      "colorName": "Marigold yellow",
+      "color": "#F2B544",
+      "motif": "marigold"
+    },
+    {
+      "id": "sangeet",
+      "title": "Sangeet",
+      "day": "Thursday",
+      "dateLabel": "21st Jan 2027",
+      "time": "7 Pm Onwards",
+      "startISO": "2027-01-21T19:00:00+05:30",
+      "endISO": "2027-01-21T23:00:00+05:30",
+      "place": "Dehradun, Uttarakhand",
+      "dress": "Indo-western, jewel tones",
+      "colorName": "Twilight indigo",
+      "color": "#5B63B0",
+      "motif": "music"
+    },
+    {
+      "id": "baraat",
+      "title": "Baraat",
+      "day": "Friday",
+      "dateLabel": "22nd Jan 2027",
+      "time": "5 Pm Onwards",
+      "startISO": "2027-01-22T17:00:00+05:30",
+      "endISO": "2027-01-22T19:30:00+05:30",
+      "place": "Dehradun, Uttarakhand",
+      "dress": "Festive, red and gold",
+      "colorName": "Kumkum red",
+      "color": "#B8402F",
+      "motif": "lamps"
+    },
+    {
+      "id": "vivah",
+      "title": "Vivah",
+      "day": "Friday",
+      "dateLabel": "22nd Jan 2027",
+      "time": "8 Pm Onwards",
+      "startISO": "2027-01-22T20:00:00+05:30",
+      "endISO": "2027-01-23T00:00:00+05:30",
+      "place": "Dehradun, Uttarakhand",
+      "dress": "Traditional, ivory and saffron",
+      "colorName": "Saffron",
+      "color": "#E09A3E",
+      "motif": "fire"
+    },
+    {
+      "id": "reception",
+      "title": "Reception",
+      "day": "Saturday",
+      "dateLabel": "23rd Jan 2027",
+      "time": "7 Pm Onwards",
+      "startISO": "2027-01-23T19:00:00+05:30",
+      "endISO": "2027-01-23T23:30:00+05:30",
+      "place": "Dehradun, Uttarakhand",
+      "dress": "Formal, winter whites and deep blues",
+      "colorName": "Midnight blue",
+      "color": "#1D2740",
+      "motif": "peak"
+    }
+  ],
+  "reception": {
+    "title": "Grand Reception",
+    "kicker": "An evening of lights and music",
+    "dateLabel": "Saturday, 23 January 2027",
+    "time": "7:00 PM onwards",
+    "place": "Venue Name, Dehradun, Uttarakhand",
+    "dress": "Formal, winter whites and deep blues"
+  },
+  "story": {
+    "kicker": "Our Story",
+    "photos": [
+      {
+        "src": "photos/story-1.jpg",
+        "caption": "Where the river meets the mountain, we promised to meet again."
+      },
+      {
+        "src": "photos/story-2.jpg",
+        "caption": "Small lamps on a long climb, and you were always one step ahead."
+      },
+      {
+        "src": "photos/story-3.jpg",
+        "caption": "The bell we rang together, the first wish we made out loud."
+      },
+      {
+        "src": "photos/story-4.jpg",
+        "caption": "Quiet mornings, snow on the shoulders, and everything felt certain."
+      },
+      {
+        "src": "photos/story-5.jpg",
+        "caption": "Dawn on the peak: the day we decided to walk the rest of it together."
+      }
+    ]
+  },
+  "closing": {
+    "line": "We can't wait to celebrate with you",
+    "families": "With love, the Rawat & Negi families"
+  },
+  "music": {
+    "src": "audio/music-placeholder.mp3",
+    "title": "Our song (placeholder)",
+    "volume": 0.45
+  },
+  "ambience": {
+    "windVolume": 0.07
+  },
+  "info": {
+    "weather": "It will be cold and clear, around 4 degrees at the venue, so please bring warm clothing",
+    "staff": "We recommend the nearby hotel called Mandakini Residency near the venue for the staff members",
+    "parking": "Valet parking for all our guests will be available at the venue"
+  },
+  "pageTitle": "Aarav weds Kavya | A Himalayan Winter Wedding",
+  "hashtag": "#AaravWedsKavya",
+  "flagText": "हर हर महादेव",
+  "sanskrit": {
+    "top": "॥ ॐ नमः शिवाय ॥",
+    "second": "॥ हर हर महादेव ॥"
+  },
+  "message": "Between the mountains and the mantras, two families are about to become one. With hearts full of gratitude and snow-bright smiles, we invite you to walk this path with us. Your blessings, your laughter and your warmth will make our day glow. Come share the lamps, the music and the feast, and help us turn a winter evening into a memory we will carry for a lifetime!",
+  "rsvp": {
+    "whatsapp": "919800000000",
+    "events": [
+      "Mehendi",
+      "Sangeet",
+      "Wedding Ceremony",
+      "Reception"
+    ],
+    "messageTemplate": "Hi! I'd like to RSVP.\nName: {name}\nEvent(s): {events}\nNumber of People: {people}"
+  },
+  "venues": [
+    {
+      "label": "Mehendi & Haldi",
+      "coordinates": [
+        30.3165,
+        78.0322
+      ],
+      "landmark": "Nearby Landmark",
+      "address": "Full street address, Dehradun, Uttarakhand",
+      "mapsLink": ""
+    },
+    {
+      "label": "Sangeet & Baraat",
+      "coordinates": [
+        30.3398,
+        78.0525
+      ],
+      "landmark": "Nearby Landmark",
+      "address": "Full street address, Dehradun, Uttarakhand",
+      "mapsLink": ""
+    },
+    {
+      "label": "Vivah",
+      "coordinates": [
+        30.3165,
+        78.0322
+      ],
+      "landmark": "Nearby Landmark",
+      "address": "Full street address, Dehradun",
+      "mapsLink": ""
+    },
+    {
+      "label": "Reception",
+      "coordinates": [
+        30.3398,
+        78.0525
+      ],
+      "landmark": "Nearby Landmark",
+      "address": "Full street address, Dehradun",
+      "mapsLink": ""
+    }
+  ]
+}
