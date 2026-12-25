@@ -31,14 +31,6 @@ function positionScroll(layout, targetY) {
   visit(layout.root);
 }
 
-function shiftHeroNames(layout, delta) {
-  function visit(node) {
-    if (['Hero Title — Groom', 'Hero Title — weds', 'Hero Title — Bride'].includes(node.n) && node.b) node.b[1] += delta;
-    for (const child of node.k || []) visit(child);
-  }
-  visit(layout.root);
-}
-
 function shiftCompactSections(layout, delta) {
   const laterSections = new Set(['2 — Wedding Timeline', '3 — Meet the Couple', '4 — Location & Countdown', 'Grand Reception', 'Closing']);
   function visit(node) {
@@ -55,7 +47,6 @@ function shiftCompactSections(layout, delta) {
   layout.stage.h += delta;
 }
 
-for (const layout of Object.values(layouts)) shiftHeroNames(layout, 750);
 positionScroll(layouts.phone, 1190);
 positionScroll(layouts.tablet, 1190);
 positionScroll(layouts.desktop, 1390);
