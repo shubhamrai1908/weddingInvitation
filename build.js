@@ -31,9 +31,29 @@ function positionScroll(layout, targetY) {
   visit(layout.root);
 }
 
-positionScroll(layouts.phone, 438);
-positionScroll(layouts.tablet, 438);
-positionScroll(layouts.desktop, 640);
+function movePhoneContentBelowScroll(layout, delta) {
+  function visit(node) {
+    if (node.n === '393') {
+      for (const child of node.k || []) {
+        if (['2 — Wedding Timeline', '3 — Meet the Couple', '4 — Location & Countdown', 'Grand Reception', 'Closing'].includes(child.n)) {
+          child.b[1] += delta;
+        }
+      }
+      node.b[3] += delta;
+      return true;
+    }
+    const containsTarget = (node.k || []).some(visit);
+    if (containsTarget && node.b && node.b[3] > 0) node.b[3] += delta;
+    return containsTarget;
+  }
+  visit(layout.root);
+  layout.stage.h += delta;
+}
+
+positionScroll(layouts.phone, 900);
+positionScroll(layouts.tablet, 900);
+positionScroll(layouts.desktop, 900);
+movePhoneContentBelowScroll(layouts.phone, 450);
 
 function esc(s) { return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function cssB(b) { return `left:${b[0]}px;top:${b[1]}px;width:${b[2]}px;height:${b[3]}px;`; }
@@ -170,7 +190,8 @@ let current='';let scrollShift=0;
 function mount(){const cfg=selectLayout();const data=layouts[cfg.key];const shell=document.querySelector('.stage-shell');shell.style.width=(data.stage.w*cfg.zoom)+'px';shell.style.height=((data.stage.h+scrollShift)*cfg.zoom)+'px';const stage=document.querySelector('.stage');stage.style.width=data.stage.w+'px';stage.style.height=(data.stage.h+scrollShift)+'px';stage.style.zoom=cfg.zoom;stage.innerHTML=render(data.root,false);requestAnimationFrame(centerHeroNames)}
 function centerHeroNames(){const stage=document.querySelector('.stage');if(!stage)return;const sr=stage.getBoundingClientRect();const names=['Groom','weds','Bride'];const zoom=cfgZoom();for(const name of names){const layer=document.querySelector('[data-layer="Hero Title — '+name+'"]');if(!layer)continue;const leaf=layer.querySelector('div,span')||layer;leaf.style.translate='0 0'}const leaves={};for(const name of names){const layer=document.querySelector('[data-layer="Hero Title — '+name+'"]');if(layer)leaves[name]=layer.querySelector('div,span')||layer}const rect={};for(const name of names)if(leaves[name])rect[name]=leaves[name].getBoundingClientRect();if(rect.Groom&&rect.weds&&rect.Bride){const groomFS=parseFloat(getComputedStyle(leaves.Groom).fontSize)||77;const targetGap=0.17*groomFS*zoom;const dW=rect.Groom.bottom+targetGap-rect.weds.top;const dB=rect.weds.bottom+dW+targetGap-rect.Bride.top;leaves.weds.style.translate='0 '+(dW/zoom)+'px';leaves.Bride.style.translate='0 '+(dB/zoom)+'px'}for(const name of names){const leaf=leaves[name];if(!leaf)continue;const lr=leaf.getBoundingClientRect();const delta=(sr.left+sr.width/2)-(lr.left+lr.width/2);const y=parseFloat(leaf.style.translate.split(' ')[1])||0;leaf.style.translate=((delta/zoom)+'px '+(y)+'px')}}
 function cfgZoom(){return selectLayout().zoom}
-function initComponents(){document.querySelectorAll('[data-comp="pullScroll"]').forEach(el=>{el.className+=' pullscroll-ready';initPull(el)});document.querySelectorAll('[data-comp="eventCarousel"]').forEach(el=>initCarousel(el,wedding.functions,false));document.querySelectorAll('[data-comp="storyCarousel"]').forEach(el=>initStory(el));initReception();initCountdown();initRSVP();initMap();initMessage();initSnow();initBells();initAmbience();initScrollStage()}
+function initComponents(){document.querySelectorAll('[data-comp="pullScroll"]').forEach(el=>{el.className+=' pullscroll-ready';initPull(el);positionScrollPrompt(el)});document.querySelectorAll('[data-comp="eventCarousel"]').forEach(el=>initCarousel(el,wedding.functions,false));document.querySelectorAll('[data-comp="storyCarousel"]').forEach(el=>initStory(el));initReception();initCountdown();initRSVP();initMap();initMessage();initSnow();initBells();initAmbience();initScrollStage()}
+function positionScrollPrompt(root){const sheet=root.querySelector('.kd-sheet'),next=root.querySelector('.kd-next');if(!sheet||!next)return;const place=()=>{next.style.top=(sheet.offsetTop+sheet.offsetHeight+12)+'px'};place();const observer=new ResizeObserver(place);observer.observe(sheet);const mutation=new MutationObserver(place);mutation.observe(sheet,{attributes:true,attributeFilter:['style']})}
 function initPull(el){el.innerHTML='<div class="kd-scroll"><div class="kd-rod"></div><div class="kd-roller"></div><div class="kd-tassel" role="button" tabindex="0" aria-label="Pull the invitation scroll"><svg viewBox="0 0 54 70" width="54" height="70" aria-hidden><line x1="27" y1="0" x2="27" y2="35" stroke="#C98A2B" stroke-width="3"/><circle cx="27" cy="38" r="8" fill="#F2B544"/><path d="M18 46h18l-4 20h-10z" fill="#E09A3E"/></svg></div><div class="kd-sheet"><div class="kd-paper"><p class="kd-s-kicker">SAVE THE DATE</p><p class="kd-s-invite">'+esc(wedding.invitationLine)+'</p><p class="kd-s-parents"><b>'+esc(wedding.couple.groom.name)+'</b> son of '+esc(wedding.couple.groom.parents)+'<br><b>'+esc(wedding.couple.bride.name)+'</b> daughter of '+esc(wedding.couple.bride.parents)+'</p><span class="kd-s-rule"></span><p class="kd-s-date">'+esc(wedding.wedding.dateLabel)+'</p><p class="kd-s-sub">Pheras at '+esc(wedding.wedding.pheraTime)+'</p><p class="kd-s-venue"><b>'+esc(wedding.wedding.venueName)+'</b><br>'+esc(wedding.wedding.address)+'</p><p class="kd-s-count">'+countText()+'</p><button class="kd-pill kd-pill-solid calendar-open">Add to calendar</button></div></div><div class="kd-visible-date">'+esc(wedding.wedding.dateLabel)+' · '+esc(wedding.wedding.pheraTime)+'</div><div class="kd-next">On the following events</div></div>';let open=false,drag=false,start=0,h0=0,startTime=0;const sheet=el.querySelector('.kd-sheet'),tassel=el.querySelector('.kd-tassel'),roller=el.querySelector('.kd-roller'),paper=el.querySelector('.kd-paper');const max=paper.offsetHeight+48;function setH(h){sheet.style.height=Math.max(0,Math.min(max,h))+'px';const next=el.querySelector('.kd-next');if(next)next.style.top=(112+Math.max(0,parseFloat(sheet.style.height||0)))+'px'};function down(e){drag=true;start=e.clientY||e.touches?.[0]?.clientY||0;h0=parseFloat(sheet.style.height||0);startTime=performance.now();e.preventTarget?.setPointerCapture?.(e.pointerId)};function move(e){if(!drag)return;const y=e.clientY||e.touches?.[0]?.clientY||0;const dy=y-start;setH(h0+dy*1.6)};function up(e){if(!drag)return;drag=false;const y=e.clientY||e.changedTouches?.[0]?.clientY||start;const dy=y-start,v=dy/Math.max(1,performance.now()-startTime);if(open){open=dy>=-24&&v>=-0.35}else{open=dy>24||v>0.35};if(!open){open=false;setH(0)}else{open=true;setH(max)};scrollShift=open?max:0;mount()};[tassel,roller].forEach(b=>{b.addEventListener('pointerdown',down,{passive:true});b.addEventListener('pointermove',move,{passive:true});b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open=!open;scrollShift=open?max:0;setH(open?max:0);mount()}})});el.querySelector('.calendar-open').addEventListener('click',()=>openGoogle(wedding.wedding))}
 function countText(){const ms=Math.max(0,new Date(wedding.wedding.startISO)-new Date()),d=Math.floor(ms/86400000),h=Math.floor(ms%86400000/3600000),m=Math.floor(ms%3600000/60000);return d+' days · '+h+' hrs · '+m+' min'}
 function openGoogle(e){const dates=s=>new Date(s).toISOString().replace(/[-:]|\.\d{3}/g,'').replace('000Z','Z');const u=new URL('https://calendar.google.com/calendar/render');u.search=new URLSearchParams({action:'TEMPLATE',text:e.title||('Wedding of '+wedding.couple.groom.name+' and '+wedding.couple.bride.name),dates:dates(e.startISO||wedding.wedding.startISO)+'/'+dates(e.endISO||wedding.wedding.endISO),location:e.place||wedding.wedding.address,details:e.dress||wedding.invitationLine}).toString();window.open(u,'_blank','noopener')}
