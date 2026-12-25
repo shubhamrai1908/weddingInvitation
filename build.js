@@ -61,6 +61,15 @@ function shiftDesktopSections(layout, delta) {
   layout.stage.h += delta;
 }
 
+function hideDuplicateNames(layout) {
+  function visit(node) {
+    if (['Groom Name', 'Bride Name'].includes(node.n)) node.op = 0;
+    for (const child of node.k || []) visit(child);
+  }
+  visit(layout.root);
+}
+
+for (const layout of Object.values(layouts)) hideDuplicateNames(layout);
 positionScroll(layouts.phone, 900);
 positionScroll(layouts.tablet, 900);
 positionScroll(layouts.desktop, 900);
