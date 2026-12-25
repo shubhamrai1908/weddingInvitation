@@ -31,14 +31,19 @@ function positionScroll(layout, targetY) {
   visit(layout.root);
 }
 
-function movePhoneContentBelowScroll(layout, delta) {
+function shiftHeroNames(layout, delta) {
+  function visit(node) {
+    if (['Hero Title — Groom', 'Hero Title — weds', 'Hero Title — Bride'].includes(node.n) && node.b) node.b[1] += delta;
+    for (const child of node.k || []) visit(child);
+  }
+  visit(layout.root);
+}
+
+function shiftCompactSections(layout, delta) {
+  const laterSections = new Set(['2 — Wedding Timeline', '3 — Meet the Couple', '4 — Location & Countdown', 'Grand Reception', 'Closing']);
   function visit(node) {
     if (node.n === '393') {
-      for (const child of node.k || []) {
-        if (['2 — Wedding Timeline', '3 — Meet the Couple', '4 — Location & Countdown', 'Grand Reception', 'Closing'].includes(child.n)) {
-          child.b[1] += delta;
-        }
-      }
+      for (const child of node.k || []) if (laterSections.has(child.n)) child.b[1] += delta;
       node.b[3] += delta;
       return true;
     }
@@ -50,10 +55,12 @@ function movePhoneContentBelowScroll(layout, delta) {
   layout.stage.h += delta;
 }
 
-positionScroll(layouts.phone, 900);
-positionScroll(layouts.tablet, 900);
-positionScroll(layouts.desktop, 900);
-movePhoneContentBelowScroll(layouts.phone, 450);
+for (const layout of Object.values(layouts)) shiftHeroNames(layout, 750);
+positionScroll(layouts.phone, 1190);
+positionScroll(layouts.tablet, 1190);
+positionScroll(layouts.desktop, 1390);
+shiftCompactSections(layouts.phone, 690);
+shiftCompactSections(layouts.tablet, 200);
 
 function esc(s) { return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function cssB(b) { return `left:${b[0]}px;top:${b[1]}px;width:${b[2]}px;height:${b[3]}px;`; }
