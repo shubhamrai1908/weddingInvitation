@@ -47,11 +47,23 @@ function shiftCompactSections(layout, delta) {
   layout.stage.h += delta;
 }
 
-positionScroll(layouts.phone, 1190);
-positionScroll(layouts.tablet, 1190);
-positionScroll(layouts.desktop, 1390);
-shiftCompactSections(layouts.phone, 690);
-shiftCompactSections(layouts.tablet, 200);
+function shiftDesktopSections(layout, delta) {
+  const laterSections = new Set(['2 — Wedding Timeline', '3 — Meet the Couple', '4 — Location & Countdown', 'Grand Reception', 'Closing']);
+  function visit(node) {
+    if (node.n === 'Main') {
+      for (const child of node.k || []) if (laterSections.has(child.n)) child.b[1] += delta;
+      node.b[3] += delta;
+      return true;
+    }
+    return (node.k || []).some(visit);
+  }
+  visit(layout.root);
+  layout.stage.h += delta;
+}
+
+positionScroll(layouts.phone, 900);
+positionScroll(layouts.tablet, 900);
+positionScroll(layouts.desktop, 900);
 
 function esc(s) { return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function cssB(b) { return `left:${b[0]}px;top:${b[1]}px;width:${b[2]}px;height:${b[3]}px;`; }
